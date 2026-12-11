@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SwitchDeck</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="app sidepanel">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <div>
+          <h1>SwitchDeck</h1>
+          <span class="sub">Visual Tab Workspaces</span>
+        </div>
+      </div>
+      <div class="row" style="gap:4px">
+        <button class="btn btn-ghost btn-xs" id="clearAllBtn" title="Clear all workspaces">Clear All</button>
+        <button class="btn btn-ghost btn-xs" id="themeBtn">Theme</button>
+      </div>
+    </header>
+
+    <div class="confirm-bar hidden" id="clearAllConfirm">
+      <span>Delete ALL workspaces?</span>
+      <div class="row" style="gap:4px">
+        <button class="btn btn-danger btn-xs" id="confirmClearAllBtn">Confirm</button>
+        <button class="btn btn-xs" id="cancelClearAllBtn">Cancel</button>
+      </div>
+    </div>
+
+    <section class="card col">
+      <div class="row">
+        <input class="input" id="wsNameInput" placeholder="Name current window (e.g., Deep Work)">
+        <button class="btn btn-primary" id="saveWsBtn" style="white-space:nowrap">+ Save</button>
+      </div>
+      <div class="search-wrap">
+        <input class="input" id="searchInput" placeholder="Search workspaces or tabs...">
+        <button class="clear-search-btn hidden" id="clearSearchBtn" type="button" aria-label="Clear search">×</button>
+      </div>
+    </section>
+
+    <div class="ws-grid" id="wsList"></div>
+
+    <footer class="footer">
+      <span class="footer-hint">Right-click any page to teleport tab</span>
+      <div class="footer-actions">
+        <select class="select-sm" id="importMode" aria-label="Import mode" title="Import mode">
+          <option value="merge">Merge</option>
+          <option value="replace">Replace</option>
+        </select>
+        <button class="btn btn-ghost btn-xs" id="importJsonBtn">Import</button>
+        <input type="file" id="importJsonFile" accept=".json" style="display:none">
+        <button class="btn btn-ghost btn-xs" id="exportMdBtn">Export MD</button>
+        <button class="btn btn-ghost btn-xs" id="exportJsonBtn">Backup JSON</button>
+      </div>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
