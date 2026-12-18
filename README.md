@@ -6,6 +6,16 @@
 
 ![SwitchDeck Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Side Panel Launcher | 2. Saved Tab Decks |
+| :---: | :---: |
+| ![1. Side Panel Launcher](docs/01-overview.png)<br>_One-click workspace capture from active Chrome windows._ | ![2. Saved Tab Decks](docs/02-action.png)<br>_Multiple tab collections stored locally with tab counts._ |
+
+| 3. Inspect & Resume Notes | 4. Dark Theme & Export |
+| :---: | :---: |
+| ![3. Inspect & Resume Notes](docs/03-controls.png)<br>_Expanded tab URL list with persistent resume-where-I-left-off notes._ | ![4. Dark Theme & Export](docs/04-result.png)<br>_Dark appearance with Markdown/JSON export and reset actions._ |
+
 ## Overview
 Save and swap entire browser workspaces with Tab Groups and context notes in one click. Built using `Chrome Side Panel, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -53,6 +63,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
